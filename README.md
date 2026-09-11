@@ -3,7 +3,7 @@
 **The Open-Source Autonomous Software Engineer**
 
 Understand repositories, solve issues, write code, run tests, create pull requests, and accelerate software development with coordinated AI agents.
-
+   
 > ⚠️ **Project status: early-stage scaffold.** This repository ships a working app skeleton (frontend + API + Docker + CI), a complete architecture and design documentation set, and a phased roadmap. The advanced capabilities described in `/docs` (multi-agent memory, repository intelligence, planetary-scale deployment) are **designs to build toward**, not claims about what's already running. See [`docs/roadmap.md`](docs/roadmap.md) for what's implemented today vs. planned.
 
 ---
