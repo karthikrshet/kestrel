@@ -31,7 +31,7 @@ export const runStepDispatchedPayload = z.object({
   run_id: z.string().uuid(),
   step_id: z.string().uuid(),
   tool: z.enum(["read_file", "write_file", "run_tests", "git_commit", "git_push"]),
-  args: z.record(z.unknown()),
+  args: z.record(z.string(), z.unknown()),
   timeout_ms: z.number().int().positive().default(300_000),
 });
 export const runStepDispatchedEvent = eventEnvelopeSchema.extend({
